@@ -1,0 +1,8 @@
+BEGIN
+
+TEX #mensaje1;
+#mensaje1 := "hola";
+TEX #mensaje2 := "anda";
+TEX #mensaje3 := #mensaje1 + #mensaje2;
+
+END

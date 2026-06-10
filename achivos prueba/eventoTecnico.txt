@@ -1,0 +1,10 @@
+BEGIN
+NRO #temperatura;
+TEX #alerta;
+
+#temperatura := 95;
+
+WHEN (#temperatura < 100) {
+    #alerta := "ALERTA TECNICA: Temperatura crítica!";
+}
+END

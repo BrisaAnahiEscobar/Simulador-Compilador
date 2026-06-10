@@ -1,0 +1,14 @@
+BEGIN
+TEX #mensaje1;
+TEX #mensaje2;
+TEX #confirmar;
+TEX #respuesta;
+
+#mensaje1 := "ok";
+#mensaje2 := "negativo";
+#confirmar := "ok";
+
+WHEN (#mensaje1 EQ #confirmar) {
+    #respuesta := "Alerta casual: se recibió un OK del usuario";
+}
+END
